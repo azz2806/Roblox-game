@@ -9,6 +9,9 @@ environment = "roblox"
 [indices]
 default = "https://github.com/pesde-pkg/index"
 
+[wally_indices]
+default = "https://github.com/UpliftGames/wally-index"
+
 [scripts]
 roblox_sync_config_generator = ".pesde/scripts/roblox_sync_config_generator.luau"
 sourcemap_generator = ".pesde/scripts/sourcemap_generator.luau"
@@ -22,4 +25,5 @@ pesde = "^0.7.0"
 lune = "^0.10.2"
 
 [dependencies]
+ModuleLoader = { wally = "crusherfire/module-loader", version = "=4.0.1" }
 vide = { name = "centau/vide", version = "^0.4.0" }
