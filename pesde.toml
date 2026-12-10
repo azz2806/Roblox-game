@@ -9,6 +9,9 @@ environment = "roblox"
 [indices]
 default = "https://github.com/pesde-pkg/index"
 
+[wally_indices]
+default = "https://github.com/UpliftGames/wally-index"
+
 [scripts]
 roblox_sync_config_generator = ".pesde/scripts/roblox_sync_config_generator.luau"
 sourcemap_generator = ".pesde/scripts/sourcemap_generator.luau"
@@ -22,4 +25,10 @@ pesde = "^0.7.0"
 lune = "^0.10.2"
 
 [dependencies]
-vide = { name = "centau/vide", version = "^0.4.0" }
+Charm = { wally = "littensy/charm", version = "=0.11.1" }
+CharmSync = { wally = "littensy/charm-sync", version = "=0.4.1" }
+ModuleLoader = { wally = "crusherfire/module-loader", version = "=4.0.1" }
+ProfileStore = { wally = "lm-loleris/profilestore", version = "=1.0.3" }
+UILabs = { wally = "pepeeltoro41/ui-labs", version = "=2.4.2" }
+VideCharm = { wally = "littensy/vide-charm", version = "=0.4.1" }
+vide = { wally = "centau/vide", version = "=0.4.1" }
